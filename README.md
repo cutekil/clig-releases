@@ -5,11 +5,14 @@ The finished builds of Clig, an independent desktop app for Claude Code. Get the
 
 | Computer | File |
 | --- | --- |
-| Mac (macOS 15 or later) | `Clig-<version>.zip` |
-| Mac, Clig Desktop | `Clig-Desktop-<version>-mac-arm64.zip` (Apple Silicon) or `-mac-x64.zip` (Intel) |
+| Mac (macOS 15 or later) | `Clig-<version>.dmg` |
+| Mac, Clig Desktop | `Clig-Desktop-<version>-mac-arm64.dmg` (Apple Silicon) or `-mac-x64.dmg` (Intel) |
 | Windows | `Clig-Desktop-Setup-<version>.exe` |
 | Ubuntu, Debian and similar | `Clig-Desktop-<version>-x64.deb` (or `-arm64.deb`) |
 | Other Linux | `Clig-Desktop-<version>-x64.AppImage` (or `-arm64.AppImage`) |
+
+On a Mac, open the `.dmg` and drag the app onto Applications. The `.zip` files hold the same apps, and Clig uses them to
+update itself.
 
 You only need to download it once: after that, Clig updates itself. When a new version is ready, **Restart to Update**
 appears in the sidebar.
